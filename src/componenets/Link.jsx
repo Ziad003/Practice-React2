@@ -1,0 +1,9 @@
+const Link = ({ link }) => {
+  return (
+    <li>
+      <a href={link.path}>{link.name}</a>
+    </li>
+  );
+};
+
+export default Link;
