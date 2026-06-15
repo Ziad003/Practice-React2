@@ -1,6 +1,11 @@
+import axios from "axios";
 import "./App.css";
 import LineRechart from "./componenets/chart/LineRechart";
 import NavData from "./componenets/NavData";
+import { Suspense } from "react";
+import Employes from "./employe/Employes";
+
+const makesPromise = axios.get("/employee.json");
 
 function App() {
   return (
@@ -68,6 +73,10 @@ function App() {
       </div>
 
       <LineRechart></LineRechart>
+
+      <Suspense fallback={<span className="loading loading-spinner loading-lg"></span>}>
+        <Employes makesPromise={makesPromise}></Employes>
+      </Suspense>
     </>
   );
 }

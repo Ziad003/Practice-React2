@@ -1,0 +1,77 @@
+[
+  {
+    "id": 1,
+    "name": "John Smith",
+    "position": "Software Engineer",
+    "income": 75000,
+    "address": {
+      "city": "New York",
+      "country": "USA"
+    },
+    "marks": {
+      "physics": 88,
+      "chemistry": 95,
+      "math": 90
+    }
+  },
+  {
+    "id": 2,
+    "name": "Sarah Johnson",
+    "position": "UI/UX Designer",
+    "income": 68000,
+    "address": {
+      "city": "Los Angeles",
+      "country": "USA"
+    },
+    "marks": {
+      "physics": 88,
+      "chemistry": 95,
+      "math": 90
+    }
+  },
+  {
+    "id": 3,
+    "name": "Michael Brown",
+    "position": "Project Manager",
+    "income": 92000,
+    "address": {
+      "city": "Chicago",
+      "country": "USA"
+    },
+    "marks": {
+      "physics": 88,
+      "chemistry": 90,
+      "math": 90
+    }
+  },
+  {
+    "id": 4,
+    "name": "Emily Davis",
+    "position": "Data Analyst",
+    "income": 71000,
+    "address": {
+      "city": "Seattle",
+      "country": "USA"
+    },
+    "marks": {
+      "physics": 98,
+      "chemistry": 90,
+      "math": 100
+    }
+  },
+  {
+    "id": 5,
+    "name": "David Wilson",
+    "position": "Marketing Executive",
+    "income": 62000,
+    "address": {
+      "city": "Houston",
+      "country": "USA"
+    },
+    "marks": {
+      "physics": 80,
+      "chemistry": 90,
+      "math": 95
+    }
+  }
+]
